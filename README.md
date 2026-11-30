@@ -11,7 +11,7 @@ Built at LauzHack 2026.</p>
 
 A short pitch demo: solving an exercise on the page and asking for hints.
 
-<video src="video/pitch-demo-v1.mp4" controls width="100%"></video>
+<video src="https://github.com/user-attachments/assets/a0480fd3-cbd9-465f-9fef-8d23c9845ec9" controls width="100%"></video>
 
 ---
 
