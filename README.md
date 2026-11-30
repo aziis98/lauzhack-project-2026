@@ -7,6 +7,12 @@ Built at LauzHack 2026.</p>
 
 ![Hintsight canvas](docs/hero.png)
 
+## Demo
+
+A short pitch demo: solving an exercise on the page and asking for hints.
+
+<video src="video/pitch-demo-v1.mp4" controls width="100%"></video>
+
 ---
 
 ## The idea
